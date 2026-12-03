@@ -1,0 +1,477 @@
+[
+  {
+    "path": "T10/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/records/LR0001.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/ASSESSMENT.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T10/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T10/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T10/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/records/LR0001.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/ASSESSMENT.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/SKILL-MAP.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T11/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T11/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T11/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T12/source-record/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T12/source-record/events.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T12/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T12/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/MISSION.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/KNOWLEDGE-TREE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/SKILL-MAP.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/ASSESSMENT.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T13/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T13/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T13/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T14/existing.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T14/workspace/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T14/path-check.json",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T14/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T14/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/records/LR0001.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/RESOURCES.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/lessons/L0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/lessons/L0001.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/reference/evidence-quick-reference.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T15/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T15/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/KNOWLEDGE-TREE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/SKILL-MAP.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/knowledge/K04.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/RESOURCES.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T16/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T16/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T16/actual.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/MISSION.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/KNOWLEDGE-TREE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/SKILL-MAP.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/ASSESSMENT.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/STATE.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/RESOURCES.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/records/LR0001.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/records/LR0001.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/records/LR0002.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/ASSESSMENT.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T17/goal/STATE.md",
+    "operation": "replace",
+    "readback": true
+  },
+  {
+    "path": "T17/response.md",
+    "operation": "create",
+    "readback": true
+  },
+  {
+    "path": "T17/actual.md",
+    "operation": "create",
+    "readback": true
+  }
+]

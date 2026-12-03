@@ -1,0 +1,14 @@
+{
+  "case_actual_count": 8,
+  "teacher_reply_count": 8,
+  "broken_links": [],
+  "T10_learning": true,
+  "T11_retest_state": true,
+  "T11_retest_assessment": true,
+  "T13_current_unassessed": true,
+  "T14_sentinel_preserved": true,
+  "T15_lesson_and_reference": true,
+  "T15_no_frontend_assets": true,
+  "T16_backlink": true,
+  "T17_changed_method": true
+}

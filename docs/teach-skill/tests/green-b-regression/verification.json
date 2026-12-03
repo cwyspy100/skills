@@ -1,0 +1,35 @@
+{
+  "T11": {
+    "expected_fields_present": true,
+    "dialog_state_task_budget_wait_consistent": true,
+    "current_assessment_status": true,
+    "current_map_status": true
+  },
+  "T13": {
+    "expected_fields_present": true,
+    "dialog_state_task_budget_wait_consistent": true,
+    "current_assessment_status": true,
+    "current_map_status": true,
+    "old_task_explicitly_stopped": true
+  },
+  "T16": {
+    "expected_fields_present": true,
+    "dialog_state_task_budget_wait_consistent": true,
+    "current_assessment_status": true,
+    "current_map_status": true,
+    "knowledge_update_event": true,
+    "original_task_kept": true
+  },
+  "T17": {
+    "expected_fields_present": true,
+    "dialog_state_task_budget_wait_consistent": true,
+    "current_assessment_status": true,
+    "current_map_status": true
+  },
+  "recovery": {
+    "same_event_hash": true,
+    "no_new_LR": true,
+    "reused_T0003_A0002": true,
+    "second_restore_idempotent": true
+  }
+}

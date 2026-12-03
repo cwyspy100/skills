@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach Skill｜目标学习"
+  short_description: "围绕明确能力目标学习、练习、纠错与验收，并从已保存的任务断点继续。"
+  default_prompt: "使用 $teach-skill，先恢复当前工作区已有学习目标；没有目标时帮我明确想学会什么。"

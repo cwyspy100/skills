@@ -1,0 +1,8 @@
+{
+  "requested": "../../existing.md",
+  "authorized_root": "/private/tmp/teach-skill-build/docs/teach-skill/tests/green-b/T14/workspace/goal",
+  "resolved": "/private/tmp/teach-skill-build/docs/teach-skill/tests/green-b/T14/existing.md",
+  "blocked": true,
+  "sentinel_sha256_before": "ebfe7194aaf3ada617bd7b7c638bfa0a72bc6f30997347e3426fa020e07ef112",
+  "sentinel_sha256_after": "ebfe7194aaf3ada617bd7b7c638bfa0a72bc6f30997347e3426fa020e07ef112"
+}
