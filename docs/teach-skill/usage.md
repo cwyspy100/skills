@@ -23,10 +23,10 @@
 
 ## 学习数据
 
-技能目录放规则；每个目标的MISSION、STATE、双地图、来源和验收等放工作区。当前笔记库按AGENTS将学习成果放05_实践与资料，计划仍在04_目标推进系统。实际学习目标由用户选择，文档实验不是授权。真实用户能力需后续提交、陌生测试和延迟复测证明，模拟测试不计入。
+技能目录放规则；每个目标的MISSION、STATE、双地图、来源和验收等放工作区。2026-12-03本人指定：当前笔记库的teach-skill学习档案放在根目录06_学习空间，每个主题独立子目录；计划仍在04_目标推进系统。实际学习目标由用户选择，文档实验不是授权。真实用户能力需后续提交、陌生测试和延迟复测证明，模拟测试不计入。
 
 ## 文件清单
 
 入口SKILL.md；references/knowledge-tree.md、teaching-practice.md、feedback-rules.md、assessment-rules.md；templates/MISSION.md、KNOWLEDGE-TREE.md、SKILL-MAP.md、STATE.md、RESOURCES.md、lesson.md、learning-record.md、ASSESSMENT.md；agents/openai.yaml；LICENSE；THIRD-PARTY-NOTICES.md。
 
-本次真实学习入口：`/Users/water/Documents/knowledge/note/G个人成长系统/05_实践与资料/成果/G-001/teach-skill-小红书需求发现/STATE.md`。当前只有T0001基线，等待本人提交。
+本次真实学习入口：`/Users/water/Documents/knowledge/note/G个人成长系统/06_学习空间/小红书需求发现/STATE.md`。当前只有T0001基线，等待本人提交。

@@ -1,0 +1,4 @@
+Domain,Industry,Global Rank,Traffic Share,Change,New
+app.example.com,Programming and Developer Software,"#60,000",0.40%,20%,false
+tool.example.net,Programming and Developer Software,-,0.01%,New,true
+pay.example.org,Banking Credit and Lending,"#10,000",0.10%,-5%,false

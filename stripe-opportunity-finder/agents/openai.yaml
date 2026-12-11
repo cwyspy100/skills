@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stripe 产品机会研究"
+  short_description: "从 Similarweb 外链文件或浏览器页面研究产品、用户痛点与可验证机会"
+  default_prompt: "使用 $stripe-opportunity-finder，优先下载 Similarweb 外链数据，失败则读取页面，研究一个行业并只保存最终 Markdown 报告。"
